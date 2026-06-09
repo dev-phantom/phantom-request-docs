@@ -167,7 +167,7 @@ export default App;
 | `initialState`   | `R` or `null`                        | `null`                 | Initial state for the response data.                                                                          |
 | `headers`        | `Record<string, string>`             | `{}`                   | Additional headers to include in the request.                                                                |
 | `contentType`    | `"application/json" \| "multipart/form-data" \| "application/x-www-form-urlencoded"` | `"application/json"` | Content-Type of the request body.                                                                             |
-| `axiosOptions`   | `AxiosRequestConfig`                 | `{}`                   | Additional configuration options for Axios.                                                                   |
+| `fetchOptions`   | `FetchOptions`                 | `{}`                   | Additional configuration options for Fetch.                                                                   |
 | `cloudinaryUpload`| `CloudinaryUploadOptions`           | `undefined`            | Configuration for Cloudinary integration, enabling media uploads.                                             |
 | `getLatestData`  | `string`                             | `undefined`            | API route to fetch the latest data after a successful POST request.                                           |
 

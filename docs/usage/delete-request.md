@@ -89,7 +89,7 @@ The `phantomDelete` hook provides an interface for handling DELETE requests. It 
 | `onUnauthorized` | `() => void`            | `() => {}`    | Callback triggered when a `401 Unauthorized` error occurs.                 |
 | `initialState`   | `any`                   | `null`        | Initial state for the response data.                                       |
 | `headers`        | `Record<string, string>`| `{}`          | Additional headers for the request.                                        |
-| `axiosOptions`   | `AxiosRequestConfig`    | `{}`          | Custom Axios configuration for advanced use cases.                         |
+| `fetchOptions`   | `FetchOptions`    | `{}`          | Custom Fetch configuration for advanced use cases.                         |
 | `getLatestData`  | `string`                | `undefined`   | Endpoint to fetch updated data after a successful delete.                  |
 
 ---

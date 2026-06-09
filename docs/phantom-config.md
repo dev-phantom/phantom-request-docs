@@ -32,6 +32,7 @@ setPhantomConfig({
   baseURL: "http://localhost:3000/",
   params: { page: 2, limit: 20 }, // Default parameters for all requests
   getLatestData: "driver/", // Define default route for latest data
+  encryptionKey: "my-super-secret-key", // Used for E2E encryption of payloads
 });
 ```
 
@@ -55,6 +56,7 @@ setPhantomConfig({
   baseURL: "http://localhost:3000/",
   params: { page: 2, limit: 20 }, // Default parameters for all requests
   getLatestData: "driver/", // Define default route for latest data
+  encryptionKey: "my-super-secret-key", // Globally enables End-to-End Encryption
 });
 
 createRoot(document.getElementById('root')).render(

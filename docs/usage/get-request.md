@@ -22,7 +22,7 @@ function App() {
     // params: { page: 3, limit: 20 }, // Optional query parameters
     // restHeader: { "X-Custom-Header": "CustomValue" }, // Optional headers
     // asyncAwait: true, // Optional, default is `true`
-    // restOptions: { timeout: 5000 }, // Optional Axios config
+    // fetchOptions: { timeout: 5000 }, // Optional Fetch config
     // fetchOnMount: true, // Optional, default is `true`
   });
 
@@ -91,7 +91,7 @@ export default App;
 | **`params`**      | `Record<string, any>`          | -              | **(Optional)** Query parameters for the request.                                            |
 | **`restHeader`**  | `Record<string, string>`       | -              | **(Optional)** Custom headers for the request.                                              |
 | **`asyncAwait`**  | `boolean`                      | `true`         | **(Optional)** If `true`, the request will be made with `async/await`. If `false`, it will use promises. |
-| **`restOptions`** | `AxiosRequestConfig`           | -              | **(Optional)** Additional Axios config options, like timeouts, etc.                         |
+| **`fetchOptions`** | `FetchOptions`           | -              | **(Optional)** Additional Fetch config options, like timeouts, etc.                         |
 | **`fetchOnMount`** | `boolean`                     | `true`         | **(Optional)** Whether to fetch data immediately upon component mount (default is `true`).  |
 
 ### Returns

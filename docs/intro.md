@@ -5,7 +5,7 @@ sidebar_position: 1
 
 ## Overview
 
-The **goal** of `phantom-request` is to simplify making API requests with minimal code. This package allows you to make HTTP requests in a single line of code, leveraging the power of **[Axios](https://axios-http.com/)**. It is designed for developers who want to quickly perform requests with built-in support for things like token management, headers, and parameters—without worrying about boilerplate code like handling `useEffect` for data fetching (though it can be used for more control).
+The **goal** of `phantom-request` is to simplify making API requests with minimal code. This package allows you to make HTTP requests in a single line of code, leveraging a **Highly Secure End-to-End Encrypted Fetch Client**. It is designed for developers who want to quickly perform requests with built-in support for things like token management, headers, and parameters—without worrying about boilerplate code like handling `useEffect` for data fetching (though it can be used for more control).
 
 ---
 ## Installation
@@ -26,7 +26,7 @@ yarn add phantom-request
 ## Features
 
 - **Single-Line Requests:** Makes API requests in just one line of code.  
-- **Automatic Axios Integration:** Leverages **[Axios](https://axios-http.com/)** for powerful and flexible HTTP requests.  
+- **Highly Encrypted Custom Client:** Uses Web Crypto API for un-interceptable, secure, and encrypted fetch requests.  
 - **Error Handling:** Automatically handles common errors like unauthorized access with custom handlers.  
 - **Token and Header Management:** Supports automatic token injection and custom headers.  
 - **Manual Refetch:** Allows manual triggering of a refetch without needing additional `useEffect` hooks.  

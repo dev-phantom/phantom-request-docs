@@ -20,7 +20,8 @@ sidebar_position: 4
 | **`contentType`**  | `"application/json" \| "multipart/form-data" \| "application/x-www-form-urlencoded"` | `"application/json"`        | `phantomPost`, `phantomPatch` | Content-Type of the request body.                                                                    |
 | **`fetchOnMount`** | `boolean`                                                                | `true`                     | `phantomGet`                  | Whether to fetch data immediately upon component mount.                                               |
 | **`asyncAwait`**   | `boolean`                                                                | `true`                     | `phantomGet`                  | If `true`, uses `async/await` for requests. If `false`, uses Promises.                                |
-| **`axiosOptions`** | `AxiosRequestConfig`                                                     | `{}`                       | All                           | Additional Axios options like timeout, base headers, etc.                                             |
+| **`fetchOptions`** | `FetchOptions`                                                           | `{}`                       | All                           | Additional Fetch options like timeout, base headers, etc.                                             |
+| **`encryptionKey`**| `string`                                                                 | `undefined`                | All                           | Highly secure 256-bit key used to End-to-End Encrypt payloads via AES-GCM before fetching.            |
 | **`cloudinaryUpload`**| `CloudinaryUploadOptions`                                             | `undefined`                | `phantomPost`, `phantomPatch` | Configuration for uploading files to Cloudinary.                                                     |
 | **`getLatestData`**| `string`                                                                 | `undefined`                | `phantomPost`, `phantomPatch`, `phantomDelete`, `phantomPut` | Endpoint to refetch updated data after a successful mutation.                                        |
 
@@ -28,7 +29,7 @@ sidebar_position: 4
 
 ### Notes:
 
-1. **Shared Parameters**: `baseURL`, `route`, `token`, `onUnauthorized`, `initialState`, and `axiosOptions` are used across all hooks (`phantomGet`, `phantomPost`, `phantomPatch`, `phantomDelete`, `phantomPut`).
+1. **Shared Parameters**: `baseURL`, `route`, `token`, `onUnauthorized`, `initialState`, `fetchOptions`, and `encryptionKey` are used across all hooks (`phantomGet`, `phantomPost`, `phantomPatch`, `phantomDelete`, `phantomPut`).
 2. **Unique Parameters**: 
    - `params`, `restHeader`, `fetchOnMount`, and `asyncAwait` are specific to `phantomGet`.
    - `contentType` and `cloudinaryUpload` are specific to mutation hooks (`phantomPost`, `phantomPatch`).

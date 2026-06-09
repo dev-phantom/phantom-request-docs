@@ -24,9 +24,9 @@ sidebar_position: 6
 - **Type:** `() => void`
 - **Description:** Callback invoked when a `401 Unauthorized` response is received.
 
-### `axiosOptions`
-- **Type:** `AxiosRequestConfig`
-- **Description:** Advanced Axios configurations such as timeouts or interceptors.
+### `fetchOptions`
+- **Type:** `FetchOptions`
+- **Description:** Advanced Fetch configurations such as timeouts or interceptors.
 
 ---
 
